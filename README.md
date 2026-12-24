@@ -1,3 +1,7 @@
+> **Credit:** This is a copy of the [LukeZGD](https://github.com/LukeZGD) project's [Legacy-iOS-Kit](https://github.com/LukeZGD/Legacy-iOS-Kit). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original GPL-3.0 license is kept unchanged.
+
+# Legacy iOS Kit
+
 # Legacy iOS Kit
 
 - (formerly iOS-OTA-Downgrader)
